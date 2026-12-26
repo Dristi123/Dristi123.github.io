@@ -12,13 +12,13 @@ redirect_from:
 
 <h1>News</h1>
 
+- **[December 2026]** First-authored paper, <a href="https://arxiv.org/abs/2608.04195">SONAR: Reference-Free, Task-Aware Evaluation of Code Summaries from the Perspective of LLMs</a> accepted to <b>ICSE</b> 2027 - Research Track!!
+
 - **[October 2026]** New preprint alert! Our tool paper, <a href="https://arxiv.org/abs/2610.38337">DIFUZZI: A Differential Fuzzing Tool for Code Functional Similarity Assessment</a>, is now available on arXiv.
 
 - **[October 2026]** Organized and planned the <b>UVA CS Research Symposium 2026</b> as the Leadership Chair of CSGSG! [<a href="/gallery/#cs-research-symposium-2026">📸 Photos</a>]
 
 - **[October 2026]** Selected to serve on the <b>Junior Program Committee</b> of <b>MSR 2027</b>!
-
-- **[August 2026]** Check out our latest preprint, <a href="https://arxiv.org/abs/2608.04195">SONAR: Task-Aware Code Summary Evaluation for LLM Consumers Without References</a>
 
 - **[July 2026]** Attended **FSE2026** and presented two first-authored papers. [<a href="/gallery/#fse-2026">📸 Photos</a>]
 
@@ -57,6 +57,10 @@ redirect_from:
 <span id="publications"></span>
 # Publications
 
+- **SONAR: Reference-Free, Task-Aware Evaluation of Code Summaries from the Perspective of LLMs**  
+**Simantika Bhattacharjee Dristi**, Matthew B. Dwyer  
+IEEE/ACM International Conference on Software Engineering (**ICSE**), 2027. [<a href="https://arxiv.org/abs/2608.04195" target="_blank">Preprint</a>]
+
 - **LoCaL: Countering Surface Bias in Code Evaluation Metrics**  
 **Simantika Bhattacharjee Dristi**, Matthew B. Dwyer  
 ACM International Conference on the Foundations of Software Engineering (**FSE**), 2026. [<a href="https://dl.acm.org/doi/abs/10.1145/3797089" target="_blank">Paper</a>]
@@ -76,10 +80,6 @@ IEEE International Workshop on Source Code Analysis and Manipulation, 2024.  [<a
 - **What Survives the Next Model? Benchmarking LLM-Based Techniques Against Single-Prompts**  
 Nahian Salsabil, Joy Saha, **Simantika Bhattacharjee Dristi**, Nicholas Phair, Nusrat Jahan Mozumder, Matthew B. Dwyer, Sebastian Elbaum  
 *Under review*, 2026. [<a href="https://arxiv.org/abs/2609.00468" target="_blank">Preprint</a>]
-
-- **SONAR: Task-Aware Code Summary Evaluation for LLM Consumers Without References**  
-**Simantika Bhattacharjee Dristi**, Matthew B. Dwyer  
-*Under review*, 2026. [<a href="https://arxiv.org/abs/2608.04195" target="_blank">Preprint</a>]
 
 
 
