@@ -71,7 +71,7 @@ International Workshop on Software Engineering for and with Trustworthy LLMs (**
 
 - **The Fault in our Stars: Quality Assessment of Code Generation Benchmarks**  
 Mohammed Latif Siddiq, **Simantika Bhattacharjee Dristi**, Joy Saha, Joanna C. S. Santos  
-IEEE International Workshop on Source Code Analysis and Manipulation, 2024.  [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10795375" target="_blank">Paper</a>]
+IEEE International Conference on Source Code Analysis and Manipulation (**SCAM**), 2024.  [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10795375" target="_blank">Paper</a>]
 
 - **DIFUZZI: A Differential Fuzzing Tool for Code Functional Similarity Assessment**  
 **Simantika Bhattacharjee Dristi**, Matthew B. Dwyer  
